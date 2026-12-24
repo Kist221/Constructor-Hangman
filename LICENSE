@@ -1,0 +1,32 @@
+ISC-derived Software License with No AI Training Condition
+
+Copyright (c) Dillon Faulkner (Kist221)
+
+This license applies only to the original, copyrightable material in
+this repository for which Dillon Faulkner (Kist221) controls the relevant
+rights (the "Covered Material").
+
+Permission to use, copy, modify, and/or distribute the Covered Material
+for any purpose with or without fee is hereby granted, provided that
+the above copyright notice and this permission notice appear in all
+copies and the No AI Training condition below is observed.
+
+No AI Training. The permissions granted by this license are subject to
+the condition that the Covered Material may not be used, or supplied
+for use, to train, fine-tune, or otherwise update the learned parameters
+of an artificial intelligence or machine-learning model. This condition
+also applies to compiling or distributing training datasets containing
+the Covered Material for those purposes.
+
+Prior permissions continue under their original terms. This license
+does not modify the terms for third-party code, dependencies, assets,
+course materials, or contributions owned by others. Rights available
+independently under applicable law are unaffected.
+
+THE COVERED MATERIAL IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL
+WARRANTIES WITH REGARD TO THIS MATERIAL INCLUDING ALL IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE
+FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY
+DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER
+IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING
+OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS MATERIAL.
